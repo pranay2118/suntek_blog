@@ -1,0 +1,24 @@
+POST http://localhost:3000/common-api/login
+Content-Type: application/json
+
+{
+    "password": "pranay123",
+    "email": "23eg105b53@anurag.edu.in"
+}
+
+###
+POST http://localhost:3000/users-api/comments
+Content-Type: application/json
+
+{
+    "articleId": "698979ce7392071bbbcb77fd",
+    "user":"698974c279c48dad6c94693e",
+    "comment": "hello"
+}
+
+###
+GET http://localhost:3000/users-api/users/articles
+
+
+
+i nned 
